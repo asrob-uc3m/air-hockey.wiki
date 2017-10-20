@@ -1,6 +1,7 @@
 ![](https://asrob-uc3m.github.io/img/air-hockey-full.jpg)
 
-## Welcome to the AIr-hockey wiki!
+## AIr-hockey
+##### *Mesa de air hockey robótica con inteligencia artificial*
 
 La máquina AIr Hockey de G.A.M.E. será una mesa de Air Hockey normal, con agujeritos de aire y eso. Sin patas (o muy cortitas).
 
