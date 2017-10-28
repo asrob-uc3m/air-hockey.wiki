@@ -2,7 +2,7 @@
 
 ### 24 de Octubre de 2017
 En la reunión del día 24 de Octubre de 2017, hicimos los siguientes progresos:
-* **Hardware**: [David](https://github.com/davidvelascogarcia) y [Jorge](https://github.com/jorfru) comenzaron a trabajar en la parte hardware del proyecto, buscando diseños similares que poder adaptar. Detalles en [la correspondiente issue]().
+* **Hardware**: [David](https://github.com/davidvelascogarcia) y [Jorge](https://github.com/jorfru) comenzaron a trabajar en la parte hardware del proyecto, buscando diseños similares que poder adaptar. Detalles en [la correspondiente issue](https://github.com/asrob-uc3m/air-hockey/issues/6).
 * **Visión**:  [Jorge](https://github.com/jorgercobo) y [David](https://github.com/David-Estevez) estuvimos pensando cómo colocar la cámara, cómo corregir la perspectiva de las imágenes y cómo detectar la posición del disco y del golpeador. Detalles en [la correspondiente issue](https://github.com/asrob-uc3m/air-hockey/issues/8).
 * **AI**: [Quique](https://github.com/KFRodicio) estuvo investigando diversos ejemplos de OpenAI gym y probando controladores sencillos.
 
