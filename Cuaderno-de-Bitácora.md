@@ -1,4 +1,7 @@
 # 2017
+### 31 de Octubre de 2017
+En la reunión de hoy se han realizado las siguientes tareas:
+* **Visión**: [Jorge](https://github.com/jorgercobo) y [David](https://github.com/David-Estevez) han tomado datos experimentales de la mesa de Air Hockey con la webcam y GRIP (viva GRIP!).
 
 ### 24 de Octubre de 2017
 En la reunión del día 24 de Octubre de 2017, hicimos los siguientes progresos:
