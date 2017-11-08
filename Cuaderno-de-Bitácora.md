@@ -1,4 +1,10 @@
 # 2017
+### 7 de Noviembre de 2017
+En la reunión de hoy se han realizado las siguientes tareas:
+* **Visión**: [David](https://github.com/David-Estevez) inspeccionó el código de su proyecto [Gecko](https://github.com/David-Estevez/gecko). Las conclusiones de dicha inspección se pueden leer en la [issue correspodiente](https://github.com/asrob-uc3m/air-hockey/issues/9).
+* **Hardware**: [David](https://github.com/davidvelascogarcia) continuó trabajando en la parte mecánica de la máquina.
+* [Carlos](https://github.com/kleiren) se pasó por la reunión a ver en qué podía trabajar, e intentó instalarse GRIP en Fedora.
+
 ### 31 de Octubre de 2017
 En la reunión de hoy se han realizado las siguientes tareas:
 * **Visión**: [Jorge](https://github.com/jorgercobo) y [David](https://github.com/David-Estevez) han tomado datos experimentales de la mesa de Air Hockey con la webcam y GRIP (viva GRIP!). Estas imágenes se pueden descargar [aquí](https://sourceforge.net/projects/asrob/files/game/2017-10-31-airhockey-webcam-pics/).
