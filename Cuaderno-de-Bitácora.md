@@ -1,4 +1,9 @@
 # 2017
+### 15 de Noviembre de 2017
+En la reunión de hoy se han realizado las siguientes tareas:
+* **Hardware**: [David](https://github.com/davidvelascogarcia) continuó trabajando en la parte mecánica de la máquina.
+* **AI**: [Quique](https://github.com/KFRodicio) estuvo investigando diversos ejemplos de OpenAI gym y probando controladores sencillos.
+
 ### 7 de Noviembre de 2017
 En la reunión de hoy se han realizado las siguientes tareas:
 * **Visión**: [David](https://github.com/David-Estevez) inspeccionó el código de su proyecto [Gecko](https://github.com/David-Estevez/gecko). Las conclusiones de dicha inspección se pueden leer en la [issue correspodiente](https://github.com/asrob-uc3m/air-hockey/issues/9).
