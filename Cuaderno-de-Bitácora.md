@@ -1,4 +1,9 @@
 # 2017
+### 29 de Noviembre de 2017
+En la reunión de hoy se han realizado las siguientes tareas:
+* **Hardware**: [David](https://github.com/davidvelascogarcia)  [llenar aquí lo que has hecho]
+* **Visión**: [Jorge](https://github.com/jorgercobo) y [David](https://github.com/David-Estevez) han estado investigando nuevas formas de calibrar la mesa de air hockey (ver [issue 10](https://github.com/asrob-uc3m/air-hockey/issues/10) para más info).
+
 ### 15 de Noviembre de 2017
 En la reunión de hoy se han realizado las siguientes tareas:
 * **Hardware**: [David](https://github.com/davidvelascogarcia) continuó trabajando en la parte mecánica de la máquina.
