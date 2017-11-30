@@ -1,7 +1,7 @@
 # 2017
 ### 29 de Noviembre de 2017
 En la reunión de hoy se han realizado las siguientes tareas:
-* **Hardware**: [David](https://github.com/davidvelascogarcia)  [llenar aquí lo que has hecho]
+* **Hardware**: [David](https://github.com/davidvelascogarcia) ha continuado desarrollando el modelado 3D de la mesa air-hockey. Se ha impreso en 3D, la versión 1.0 de la sujeción del golpeador y analizado posibles contras del diseño. Se ha modelado la versión 2.0 de la sujeción, corrigiendo fallos y mejorando la robustez del sistema. Se ha añadido los dentados de los componentes des assembly. Se han generado los modelos de las poleas de sujeción.
 * **Visión**: [Jorge](https://github.com/jorgercobo) y [David](https://github.com/David-Estevez) han estado investigando nuevas formas de calibrar la mesa de air hockey (ver [issue 10](https://github.com/asrob-uc3m/air-hockey/issues/10) para más info).
 
 ### 15 de Noviembre de 2017
