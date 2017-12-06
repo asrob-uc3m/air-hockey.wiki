@@ -1,4 +1,8 @@
 # 2017
+### 5 de Diciembre de 2017
+En la reunión de hoy se han realizado las siguientes tareas:
+* **Hardware**: [David](https://github.com/davidvelascogarcia) ha continuado desarrollando el modelado 3D de la mesa air-hockey. Se ha modelado la versión 3.0 de la sujeción, corrigiendo fallos y mejorando la robustez del sistema. 
+
 ### 29 de Noviembre de 2017
 En la reunión de hoy se han realizado las siguientes tareas:
 * **Hardware**: [David](https://github.com/davidvelascogarcia) ha continuado desarrollando el modelado 3D de la mesa air-hockey. Se ha impreso en 3D, la versión 1.0 de la sujeción del golpeador y analizado posibles contras del diseño. Se ha modelado la versión 2.0 de la sujeción, corrigiendo fallos y mejorando la robustez del sistema. Se ha añadido el dentado de los componentes del assembly. Se han generado los modelos de las poleas de sujeción.
