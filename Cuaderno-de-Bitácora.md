@@ -1,4 +1,8 @@
 # 2017
+### 12 de Diciembre de 2017
+En la reunión de hoy se han realizado las siguientes tareas:
+* **Visión**: [David](https://github.com/David-Estevez) ha realizado [algunos avances](https://github.com/asrob-uc3m/air-hockey/issues/9#issuecomment-351240253) en la detección del golpeador.
+
 ### 5 de Diciembre de 2017
 En la reunión de hoy se han realizado las siguientes tareas:
 * **Hardware**: [David](https://github.com/davidvelascogarcia) ha continuado desarrollando el modelado 3D de la mesa air-hockey. Se ha modelado la versión 3.0 de la sujeción, corrigiendo fallos y mejorando la robustez del sistema. 
