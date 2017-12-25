@@ -1,4 +1,9 @@
 # 2017
+### 19 de Diciembre de 2017
+En la reunión de hoy se han realizado las siguientes tareas:
+* **Visión**: [David](https://github.com/David-Estevez) ha realizado [algunas pruebas](https://github.com/asrob-uc3m/air-hockey/issues/9#issuecomment-353884564) del código de detección del golpeador.
+
+
 ### 12 de Diciembre de 2017
 En la reunión de hoy se han realizado las siguientes tareas:
 * **Visión**: [David](https://github.com/David-Estevez) ha realizado [algunos avances](https://github.com/asrob-uc3m/air-hockey/issues/9#issuecomment-351240253) en la detección del golpeador.
