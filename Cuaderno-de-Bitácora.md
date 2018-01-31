@@ -1,4 +1,8 @@
 # 2018
+### 31 de Enero de 2018 
+* **Visión**: [David](https://github.com/David-Estevez) ha añadido una cámara falsa para pruebas y ha integrado la detección del disco (ver detalles en [issue 8](https://github.com/asrob-uc3m/air-hockey/issues/8#issuecomment-362093759
+)).
+
 ### 23 de Enero de 2018
 En la reunión de hoy se han realizado las siguientes tareas:
 * **Visión**: [David](https://github.com/David-Estevez) ha realizado un sencillo código para calibrar el air hockey (ver [issue 10](https://github.com/asrob-uc3m/air-hockey/issues/10)).
